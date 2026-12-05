@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <rect width="360" height="520" fill="#2A3B4C"/>
+  <rect x="0" y="0" width="22" height="520" fill="#1A2633"/>
+  <rect x="28" y="24" width="308" height="472" fill="none" stroke="#DEC078" stroke-width="2"/>
+  <rect x="150" y="106" width="64" height="64" transform="rotate(45 182 138)" fill="none" stroke="#DEC078" stroke-width="1.8"/>
+  <text x="182" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#DEC078">WORKBOOK</text>
+  <text x="182" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="27" font-weight="bold" fill="#FDFBF7">A Primer on</text>
+  <text x="182" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="27" font-weight="bold" fill="#FDFBF7">Critical Logic</text>
+  <line x1="125" y1="352" x2="239" y2="352" stroke="#C9A24D" stroke-width="1.2"/>
+  <text x="182" y="395" text-anchor="middle" font-family="sans-serif" font-size="15" letter-spacing="1" fill="#F3ECE0">V. Suryanarayana</text>
+  <text x="182" y="462" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#DEC078">PHILOSOPHY &amp; RATIONALISM</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <rect width="360" height="520" fill="#5E232D"/>
+  <rect x="0" y="0" width="22" height="520" fill="#42151D"/>
+  <rect x="28" y="24" width="308" height="472" fill="none" stroke="#C9A24D" stroke-width="2"/>
+  <path d="M126 142 Q154 122 182 142 T238 142" fill="none" stroke="#DEC078" stroke-width="2"/>
+  <path d="M126 156 Q154 136 182 156 T238 156" fill="none" stroke="#C9A24D" stroke-width="1.4"/>
+  <text x="182" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#DEC078">ANTHOLOGY</text>
+  <text x="182" y="276" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#FDFBF7">Rivers of Telugu</text>
+  <text x="182" y="312" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#FDFBF7">Literary Heritage</text>
+  <line x1="125" y1="348" x2="239" y2="348" stroke="#C9A24D" stroke-width="1.2"/>
+  <text x="182" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" letter-spacing="1" fill="#F3ECE0">Dr. Padmavathi Devi</text>
+  <text x="182" y="462" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#DEC078">LITERATURE &amp; CULTURE</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <rect width="360" height="520" fill="#F3ECE0"/>
+  <rect x="0" y="0" width="22" height="520" fill="#5C0F1B"/>
+  <rect x="30" y="24" width="306" height="472" fill="none" stroke="#8B1E2E" stroke-width="1.8"/>
+  <rect x="138" y="105" width="88" height="60" fill="none" stroke="#8B1E2E" stroke-width="1.8"/>
+  <polyline points="138,105 182,138 226,105" fill="none" stroke="#8B1E2E" stroke-width="1.8"/>
+  <text x="182" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#946D1F">YOUTH SERIES</text>
+  <text x="182" y="278" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#5C0F1B">Letters to a</text>
+  <text x="182" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#5C0F1B">Young Thinker</text>
+  <line x1="125" y1="348" x2="239" y2="348" stroke="#B5892E" stroke-width="1.5"/>
+  <text x="182" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" letter-spacing="1" fill="#353230">Meenakshi Sundaram</text>
+  <text x="182" y="462" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#721523">EDUCATION &amp; YOUTH</text>
+</svg>

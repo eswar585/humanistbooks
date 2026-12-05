@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <rect width="360" height="520" fill="#5C0F1B"/>
+  <rect x="0" y="0" width="22" height="520" fill="#450A13"/>
+  <rect x="28" y="24" width="308" height="472" fill="none" stroke="#C9A24D" stroke-width="2"/>
+  <rect x="36" y="32" width="292" height="456" fill="none" stroke="#C9A24D" stroke-width="0.8" stroke-opacity="0.6"/>
+  <circle cx="182" cy="145" r="46" fill="none" stroke="#C9A24D" stroke-width="1.5"/>
+  <path d="M150 155 Q182 125 214 155 M156 162 Q182 140 208 162 M182 110 L182 132" fill="none" stroke="#DEC078" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="182" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#DEC078">MANAVA VIKASA VEDIKA</text>
+  <text x="182" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FDFBF7">Foundations of</text>
+  <text x="182" y="322" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FDFBF7">Humanist Thought</text>
+  <line x1="125" y1="352" x2="239" y2="352" stroke="#C9A24D" stroke-width="1.2"/>
+  <text x="182" y="395" text-anchor="middle" font-family="sans-serif" font-size="15" letter-spacing="1" fill="#F3ECE0">Dr. Narasimha Rao</text>
+  <text x="182" y="462" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#DEC078">HUMANISM &amp; ETHICS</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480">
+  <rect width="360" height="480" rx="16" fill="#FDFBF7" stroke="#E8DEC8" stroke-width="2"/>
+  <rect x="0" y="0" width="360" height="84" rx="16" fill="#5C0F1B"/>
+  <rect x="0" y="64" width="360" height="20" fill="#5C0F1B"/>
+  <text x="180" y="42" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FDFBF7">UPI PAYMENT RECEIPT (SAMPLE)</text>
+  <text x="180" y="64" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DEC078">Frontend Demonstration Proof</text>
+  <circle cx="180" cy="140" r="28" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+  <path d="M167 140 L176 149 L195 130" fill="none" stroke="#2E7D32" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="192" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#24211F">UPI Transfer Submitted</text>
+  <text x="180" y="216" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5E5B57">Paid to: MANAVA VIKASA VEDIKA</text>
+  <rect x="32" y="242" width="296" height="170" rx="10" fill="#FFFFFF" stroke="#E8DEC8"/>
+  <text x="50" y="274" font-family="sans-serif" font-size="12" fill="#5E5B57">UPI ID</text>
+  <text x="310" y="274" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="600" fill="#24211F">manavavikasa.books@sbi</text>
+  <line x1="50" y1="292" x2="310" y2="292" stroke="#F3ECE0"/>
+  <text x="50" y="320" font-family="sans-serif" font-size="12" fill="#5E5B57">Reference Type</text>
+  <text x="310" y="320" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="600" fill="#24211F">UTR / UPI Ref</text>
+  <line x1="50" y1="338" x2="310" y2="338" stroke="#F3ECE0"/>
+  <text x="50" y="366" font-family="sans-serif" font-size="12" fill="#5E5B57">Verification</text>
+  <text x="310" y="366" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="600" fill="#946D1F">Requires Admin Check</text>
+  <line x1="50" y1="384" x2="310" y2="384" stroke="#F3ECE0"/>
+  <text x="180" y="446" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#5E5B57">Sample receipt image for Phase 1 UI preview</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <rect width="360" height="520" fill="#2B463C"/>
+  <rect x="0" y="0" width="22" height="520" fill="#1C3029"/>
+  <rect x="28" y="24" width="308" height="472" fill="none" stroke="#DEC078" stroke-width="2"/>
+  <path d="M142 158 C156 120, 208 120, 222 158" fill="none" stroke="#DEC078" stroke-width="2"/>
+  <line x1="132" y1="168" x2="232" y2="168" stroke="#C9A24D" stroke-width="1.5"/>
+  <circle cx="182" cy="116" r="8" fill="#DEC078"/>
+  <text x="182" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#DEC078">SOCIAL HISTORY</text>
+  <text x="182" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FDFBF7">Voices of Social</text>
+  <text x="182" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FDFBF7">Awakening</text>
+  <line x1="125" y1="352" x2="239" y2="352" stroke="#C9A24D" stroke-width="1.2"/>
+  <text x="182" y="395" text-anchor="middle" font-family="sans-serif" font-size="15" letter-spacing="1" fill="#F3ECE0">S. Venkateswarlu</text>
+  <text x="182" y="462" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#DEC078">SOCIAL REFORM &amp; SOCIETY</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <rect width="360" height="520" fill="#4B3621"/>
+  <rect x="0" y="0" width="22" height="520" fill="#332415"/>
+  <rect x="28" y="24" width="308" height="472" fill="none" stroke="#DEC078" stroke-width="2"/>
+  <circle cx="182" cy="138" r="34" fill="none" stroke="#DEC078" stroke-width="1.8"/>
+  <path d="M182 112 L188 132 L208 138 L188 144 L182 164 L176 144 L156 138 L176 132 Z" fill="#C9A24D"/>
+  <text x="182" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#DEC078">BIOGRAPHICAL PROFILES</text>
+  <text x="182" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FDFBF7">Lives of Quiet</text>
+  <text x="182" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FDFBF7">Courage</text>
+  <line x1="125" y1="352" x2="239" y2="352" stroke="#C9A24D" stroke-width="1.2"/>
+  <text x="182" y="395" text-anchor="middle" font-family="sans-serif" font-size="15" letter-spacing="1" fill="#F3ECE0">K. Satyanarayana</text>
+  <text x="182" y="462" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#DEC078">BIOGRAPHIES &amp; MEMOIRS</text>
+</svg>
